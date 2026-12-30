@@ -1,0 +1,22 @@
+# Local runtime output
+reports/
+**/reports/
+.env
+.env.*
+!.env.example
+
+# Dependencies and build artifacts
+node_modules/
+**/node_modules/
+videos/remotion/out/
+videos/remotion/dist/
+**/__pycache__/
+*.pyc
+.DS_Store
+
+# Rendered video files stay local (code, covers and source assets remain tracked)
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm

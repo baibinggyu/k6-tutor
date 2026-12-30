@@ -1,0 +1,55 @@
+capacity30 reports/2026-12-30T08-38-22.298Z
+
+
+  █ THRESHOLDS 
+
+    busy_responses{scenario:spike}
+    ✗ 'count>0' count=0
+
+    checks{scenario:recovery}
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_duration{scenario:recovery}
+    ✓ 'p(95)<250' p(95)=81.7ms
+
+    http_req_failed{scenario:normal}
+    ✓ 'rate==0' rate=0.00%
+
+    http_req_failed{scenario:recovery}
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 640     45.351169/s
+    checks_succeeded...: 100.00% 640 out of 640
+    checks_failed......: 0.00%   0 out of 640
+
+    ✓ 成功获取商品
+
+    CUSTOM
+    busy_responses.................: 0     0/s
+      { scenario:spike }...........: 0     0/s
+
+    HTTP
+    http_req_duration..............: avg=81.78ms  min=80.22ms  med=81.8ms   max=82.82ms  p(90)=82.39ms  p(95)=82.51ms 
+      { expected_response:true }...: avg=81.78ms  min=80.22ms  med=81.8ms   max=82.82ms  p(90)=82.39ms  p(95)=82.51ms 
+      { scenario:recovery }........: avg=81.42ms  min=80.7ms   med=81.55ms  max=81.78ms  p(90)=81.68ms  p(95)=81.7ms  
+    http_req_failed................: 0.00% 0 out of 640
+      { scenario:normal }..........: 0.00% 0 out of 34
+      { scenario:recovery }........: 0.00% 0 out of 56
+    http_reqs......................: 640   45.351169/s
+
+    EXECUTION
+    iteration_duration.............: avg=182.99ms min=180.82ms med=183.05ms max=184.73ms p(90)=183.69ms p(95)=183.86ms
+    iterations.....................: 640   45.351169/s
+    vus............................: 2     min=0        max=25
+    vus_max........................: 25    min=25       max=25
+
+    NETWORK
+    data_received..................: 90 kB 6.3 kB/s
+    data_sent......................: 54 kB 3.8 kB/s
+
+
+
+time="2026-12-30T16:38:37+08:00" level=error msg="thresholds on metrics 'busy_responses{scenario:spike}' have been crossed"

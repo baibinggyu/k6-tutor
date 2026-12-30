@@ -1,0 +1,56 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: main.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 4       2364.066194/s
+    checks_succeeded...: 100.00% 4 out of 4
+    checks_failed......: 0.00%   0 out of 4
+
+    ✓ 本人下单
+    ✓ 本人读到订单
+    ✓ 其他用户看不到订单
+    ✓ 匿名访问被拒绝
+
+    HTTP
+    http_req_duration..............: avg=151.83µs min=61µs     med=113.49µs max=373µs    p(90)=277µs    p(95)=324.99µs
+      { expected_response:true }...: avg=151.83µs min=61µs     med=113.49µs max=373µs    p(90)=277µs    p(95)=324.99µs
+    http_req_failed................: 0.00% 0 out of 6
+    http_reqs......................: 6     3546.099291/s
+
+    EXECUTION
+    iteration_duration.............: avg=714.29µs min=714.29µs med=714.29µs max=714.29µs p(90)=714.29µs p(95)=714.29µs
+    iterations.....................: 1     591.016548/s
+
+    NETWORK
+    data_received..................: 842 B 498 kB/s
+    data_sent......................: 828 B 489 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters

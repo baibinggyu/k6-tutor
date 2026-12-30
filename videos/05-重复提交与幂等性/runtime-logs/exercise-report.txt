@@ -1,0 +1,5 @@
+REAL RUN REPORT · 05 EXERCISE
+
+exit code: 99
+orders created: 18
+report: 2026-12-30T08-05-18.073Z

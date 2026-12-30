@@ -1,0 +1,53 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: main.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate==1' rate=50.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2      4535.147392/s
+    checks_succeeded...: 50.00% 1 out of 2
+    checks_failed......: 50.00% 1 out of 2
+
+    ✓ 商品接口返回 200
+    ✗ 单价符合预期
+      ↳  0% — ✓ 0 / ✗ 1
+
+    HTTP
+    http_req_duration..............: avg=120µs    min=120µs    med=120µs    max=120µs    p(90)=120µs    p(95)=120µs   
+      { expected_response:true }...: avg=120µs    min=120µs    med=120µs    max=120µs    p(90)=120µs    p(95)=120µs   
+    http_req_failed................: 0.00% 0 out of 1
+    http_reqs......................: 1     2267.573696/s
+
+    EXECUTION
+    iteration_duration.............: avg=371.75µs min=371.75µs med=371.75µs max=371.75µs p(90)=371.75µs p(95)=371.75µs
+    iterations.....................: 1     2267.573696/s
+
+    NETWORK
+    data_received..................: 140 B 318 kB/s
+    data_sent......................: 83 B  188 kB/s
+
+
+
+
+running (00m00.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 shared iters
+time="2026-12-30T15:35:35+08:00" level=error msg="thresholds on metrics 'checks' have been crossed"

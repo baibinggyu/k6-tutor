@@ -1,0 +1,44 @@
+short30s reports/2026-12-30T08-38-37.103Z
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+
+    http_req_duration{expected_response:true}
+    ✓ 'p(95)<250' p(95)=82.59ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 495     16.405216/s
+    checks_succeeded...: 100.00% 495 out of 495
+    checks_failed......: 0.00%   0 out of 495
+
+    ✓ 成功获取商品
+
+    CUSTOM
+    busy_responses.................: 0     0/s
+
+    HTTP
+    http_req_duration..............: avg=81.63ms  min=80.5ms   med=81.64ms  max=83.19ms  p(90)=81.91ms p(95)=82.59ms 
+      { expected_response:true }...: avg=81.63ms  min=80.5ms   med=81.64ms  max=83.19ms  p(90)=81.91ms p(95)=82.59ms 
+    http_req_failed................: 0.00% 0 out of 495
+    http_reqs......................: 495   16.405216/s
+
+    EXECUTION
+    iteration_duration.............: avg=182.83ms min=180.92ms med=182.87ms max=185.38ms p(90)=183.3ms p(95)=183.82ms
+    iterations.....................: 495   16.405216/s
+    vus............................: 3     min=3        max=3
+    vus_max........................: 3     min=3        max=3
+
+    NETWORK
+    data_received..................: 69 kB 2.3 kB/s
+    data_sent......................: 42 kB 1.4 kB/s
+
+
+

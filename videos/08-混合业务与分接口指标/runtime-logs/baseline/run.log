@@ -1,0 +1,70 @@
+baseline reports/2026-12-30T08-37-05.215Z
+
+
+  █ THRESHOLDS 
+
+    checkout_ms
+    ✓ 'p(95)<300' p(95)=2ms
+
+    checkout_ok
+    ✓ 'rate==1' rate=100.00%
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    http_req_duration{scenario:catalog,expected_response:true}
+    ✓ 'p(95)<250' p(95)=81.92ms
+
+    http_req_failed{scenario:catalog}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{scenario:checkout}
+    ✓ 'rate<0.01' rate=0.00%
+
+    iterations{scenario:catalog}
+    ✓ 'count>=80' count=81
+
+    iterations{scenario:checkout}
+    ✓ 'count>=20' count=21
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 102     10.116207/s
+    checks_succeeded...: 100.00% 102 out of 102
+    checks_failed......: 0.00%   0 out of 102
+
+    ✓ 订单一致且金额正确
+    ✓ 商品价格正确
+
+    CUSTOM
+    checkout_ms.....................................: avg=904.76µs min=0s       med=1ms     max=2ms     p(90)=1ms     p(95)=2ms    
+    checkout_ok.....................................: 100.00% 21 out of 21
+
+    HTTP
+    http_req_duration...............................: avg=53.4ms   min=66µs     med=81.52ms max=82.31ms p(90)=81.78ms p(95)=81.82ms
+      { expected_response:true }....................: avg=53.4ms   min=66µs     med=81.52ms max=82.31ms p(90)=81.78ms p(95)=81.82ms
+      { scenario:catalog,expected_response:true }...: avg=81.62ms  min=80.94ms  med=81.64ms max=82.31ms p(90)=81.81ms p(95)=81.92ms
+    http_req_failed.................................: 0.00%   0 out of 124
+      { scenario:catalog }..........................: 0.00%   0 out of 81
+      { scenario:checkout }.........................: 0.00%   0 out of 42
+    http_reqs.......................................: 124     12.298135/s
+
+    EXECUTION
+    dropped_iterations..............................: 0       0/s
+    iteration_duration..............................: avg=65.27ms  min=432.12µs med=81.86ms max=82.92ms p(90)=82.21ms p(95)=82.43ms
+    iterations......................................: 102     10.116207/s
+      { scenario:catalog }..........................: 81      8.033459/s
+      { scenario:checkout }.........................: 21      2.082749/s
+    vus.............................................: 0       min=0        max=0 
+    vus_max.........................................: 16      min=16       max=16
+
+    NETWORK
+    data_received...................................: 17 kB   1.7 kB/s
+    data_sent.......................................: 15 kB   1.5 kB/s
+
+
+

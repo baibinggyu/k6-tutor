@@ -1,0 +1,27 @@
+name: k6 本地接口回归
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.x'
+          cache: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: grafana/setup-k6-action@v1
+        with:
+          k6-version: 'v2.4.0'
+      - run: k6 version && npm run ci
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: k6-reports
+          path: '*-*/reports/'
+          retention-days: 7

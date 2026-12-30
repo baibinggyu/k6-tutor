@@ -1,0 +1,7 @@
+REAL API ISOLATION MATRIX · ROLES SWAPPED
+
+POST /private/orders   as bob    -> 201  {"id":"1","totalCents":2900}
+GET  /private/orders/1 as bob    -> 200  {"id":"1","totalCents":2900}
+GET  /private/orders/1 as alice  -> 404  {"error":"not found"}
+GET  /private/orders/1 anonymous -> 401  {}
+leak check: rejected responses contain no totalCents

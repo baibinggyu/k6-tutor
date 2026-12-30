@@ -1,0 +1,78 @@
+op_tags reports/2026-12-30T08-37-16.641Z
+
+
+  █ THRESHOLDS 
+
+    checkout_ms
+    ✓ 'p(95)<300' p(95)=2ms
+
+    checkout_ok
+    ✓ 'rate==1' rate=100.00%
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    http_req_duration{op:create}
+    ✓ 'p(95)<250' p(95)=668µs
+
+    http_req_duration{op:read}
+    ✓ 'p(95)<250' p(95)=280µs
+
+    http_req_duration{scenario:catalog,expected_response:true}
+    ✓ 'p(95)<250' p(95)=81.83ms
+
+    http_req_failed{scenario:catalog}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_req_failed{scenario:checkout}
+    ✓ 'rate<0.01' rate=0.00%
+
+    iterations{scenario:catalog}
+    ✓ 'count>=80' count=81
+
+    iterations{scenario:checkout}
+    ✓ 'count>=20' count=21
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 102     10.116187/s
+    checks_succeeded...: 100.00% 102 out of 102
+    checks_failed......: 0.00%   0 out of 102
+
+    ✓ 订单一致且金额正确
+    ✓ 商品价格正确
+
+    CUSTOM
+    checkout_ms.....................................: avg=1.61ms   min=1ms      med=2ms     max=3ms     p(90)=2ms     p(95)=2ms    
+    checkout_ok.....................................: 100.00% 21 out of 21
+
+    HTTP
+    http_req_duration...............................: avg=53.35ms  min=75µs     med=81.3ms  max=81.97ms p(90)=81.76ms p(95)=81.8ms 
+      { expected_response:true }....................: avg=53.35ms  min=75µs     med=81.3ms  max=81.97ms p(90)=81.76ms p(95)=81.8ms 
+      { op:create }.................................: avg=400.66µs min=199µs    med=401µs   max=724µs   p(90)=553µs   p(95)=668µs  
+      { op:read }...................................: avg=221.04µs min=75µs     med=236µs   max=338µs   p(90)=273µs   p(95)=280µs  
+      { scenario:catalog,expected_response:true }...: avg=81.51ms  min=80.47ms  med=81.65ms max=81.97ms p(90)=81.78ms p(95)=81.83ms
+    http_req_failed.................................: 0.00%   0 out of 124
+      { scenario:catalog }..........................: 0.00%   0 out of 81
+      { scenario:checkout }.........................: 0.00%   0 out of 42
+    http_reqs.......................................: 124     12.29811/s
+
+    EXECUTION
+    dropped_iterations..............................: 0       0/s
+    iteration_duration..............................: avg=65.29ms  min=487.45µs med=81.8ms  max=83.91ms p(90)=82.17ms p(95)=82.4ms 
+    iterations......................................: 102     10.116187/s
+      { scenario:catalog }..........................: 81      8.033443/s
+      { scenario:checkout }.........................: 21      2.082744/s
+    vus.............................................: 0       min=0        max=0 
+    vus_max.........................................: 16      min=16       max=16
+
+    NETWORK
+    data_received...................................: 17 kB   1.7 kB/s
+    data_sent.......................................: 15 kB   1.5 kB/s
+
+
+

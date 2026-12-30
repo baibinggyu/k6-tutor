@@ -1,0 +1,294 @@
+{
+  "series": {
+    "title": "k6 接口与性能测试训练",
+    "subtitle": "从第一个冒烟断言，到一次可解释的大促上线评审",
+    "description": "用 Go 本地服务和真实 k6 运行，把接口正确性、负载模型、容量边界、故障定位与 CI 质量门禁串成一条调试跟踪学习路线。",
+    "cover": "assets/covers/00-repo-cover.png",
+    "overview": "assets/covers/series-overview.png",
+    "chapters": 14,
+    "resolution": "2560×1440",
+    "fps": 30
+  },
+  "videos": [
+    {
+      "number": "01",
+      "title": "01｜冒烟测试与断言",
+      "short_title": "冒烟测试与断言",
+      "hook": "先确认关键路径正确，再讨论性能。",
+      "description": "从 data.json、open() 和 http.get() 开始，逐行拆解 check()、业务断言、checks、http_req_failed 与退出码 0/99。",
+      "tags": [
+        "冒烟测试",
+        "check()",
+        "业务断言",
+        "退出码 99"
+      ],
+      "cover": "assets/covers/01-冒烟测试与断言.png",
+      "local_video": "videos/01-冒烟测试与断言/01-冒烟测试与断言.mp4",
+      "video_in_git": false,
+      "duration_seconds": 200.981,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "02",
+      "title": "02｜数据驱动与边界值",
+      "short_title": "数据驱动与边界值",
+      "hook": "把边界输入放进数据，让断言覆盖合法与非法分支。",
+      "description": "用 SharedArray、iterationInTest、expectedStatuses 与动态 check，展示 7 条基线用例和扩展到 11 条的练习。",
+      "tags": [
+        "数据驱动",
+        "SharedArray",
+        "边界值",
+        "expectedStatuses"
+      ],
+      "cover": "assets/covers/02-数据驱动与边界值.png",
+      "local_video": "videos/02-数据驱动与边界值/02-数据驱动与边界值.mp4",
+      "video_in_git": false,
+      "duration_seconds": 162.752,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "03",
+      "title": "03｜业务流程与参数关联",
+      "short_title": "业务流程与参数关联",
+      "hook": "从商品到订单，把跨请求依赖串成一条可验证链路。",
+      "description": "用 group()、上游结果保护、POST /orders 与查单请求，解释参数关联、固定 name 标签和预期 400 的统计边界。",
+      "tags": [
+        "group()",
+        "参数关联",
+        "tags.name",
+        "流程链路"
+      ],
+      "cover": "assets/covers/03-业务流程与参数关联.png",
+      "local_video": "videos/03-业务流程与参数关联/03-业务流程与参数关联.mp4",
+      "video_in_git": false,
+      "duration_seconds": 173.419,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "04",
+      "title": "04｜身份认证与数据隔离",
+      "short_title": "身份认证与数据隔离",
+      "hook": "身份、权限与资源存在性，必须放进同一份验收矩阵。",
+      "description": "用 setup()、本地模拟 token、Bearer 鉴权和 200/404/401 响应，验证用户隔离以及拒绝响应不泄露订单信息。",
+      "tags": [
+        "setup()",
+        "Bearer",
+        "权限矩阵",
+        "数据隔离"
+      ],
+      "cover": "assets/covers/04-身份认证与数据隔离.png",
+      "local_video": "videos/04-身份认证与数据隔离/04-身份认证与数据隔离.mp4",
+      "video_in_git": false,
+      "duration_seconds": 164.416,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "05",
+      "title": "05｜重复提交与幂等性",
+      "short_title": "重复提交与幂等性",
+      "hook": "同键同参可以复用结果，同键异参必须明确冲突。",
+      "description": "用 Idempotency-Key 串起 201→200→409 的真实序列，验证重试一致性和订单总数，并说明顺序重试尚未覆盖的并发竞争。",
+      "tags": [
+        "Idempotency-Key",
+        "201 → 200",
+        "409 conflict",
+        "重试一致性"
+      ],
+      "cover": "assets/covers/05-重复提交与幂等性.png",
+      "local_video": "videos/05-重复提交与幂等性/05-重复提交与幂等性.mp4",
+      "video_in_git": false,
+      "duration_seconds": 173.205,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "06",
+      "title": "06｜基线与并发负载",
+      "short_title": "基线与并发负载",
+      "hook": "先建立可重复的正常基线，再观察吞吐与 p95 尾延迟。",
+      "description": "解释 constant-vus、sleep、Counter 与 thresholds，并通过 DELAY_MS 80→160 的单变量对照说明处理时间如何影响吞吐。",
+      "tags": [
+        "constant-vus",
+        "Counter",
+        "p95",
+        "基线对照"
+      ],
+      "cover": "assets/covers/06-基线与并发负载.png",
+      "local_video": "videos/06-基线与并发负载/06-基线与并发负载.mp4",
+      "video_in_git": false,
+      "duration_seconds": 132.352,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "07",
+      "title": "07｜到达率与吞吐量",
+      "short_title": "到达率与吞吐量",
+      "hook": "从固定 VU 切换到固定到达率，先确认真实流量是否启动。",
+      "description": "拆解 constant-arrival-rate、preAllocatedVUs/maxVUs 与 dropped_iterations；缩成单 VU 后，HTTP 仍成功但流量已经丢失。",
+      "tags": [
+        "constant-arrival-rate",
+        "dropped_iterations",
+        "VU 预算",
+        "流量调度"
+      ],
+      "cover": "assets/covers/07-到达率与吞吐量.png",
+      "local_video": "videos/07-到达率与吞吐量/07-到达率与吞吐量.mp4",
+      "video_in_git": false,
+      "duration_seconds": 122.987,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "08",
+      "title": "08｜混合业务与分接口指标",
+      "short_title": "混合业务与分接口指标",
+      "hook": "按业务比例建模，并按场景、接口和操作三层验收。",
+      "description": "用 Trend、Rate、tags 与固定路由名分别衡量浏览和结账；用真实报告解释 checkout_ms p95、checkout_ok 和 op 标签。",
+      "tags": [
+        "Trend / Rate",
+        "tags",
+        "op 维度",
+        "场景门槛"
+      ],
+      "cover": "assets/covers/08-混合业务与分接口指标.png",
+      "local_video": "videos/08-混合业务与分接口指标/08-混合业务与分接口指标.mp4",
+      "video_in_git": false,
+      "duration_seconds": 144.683,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "09",
+      "title": "09｜阶梯加压与容量",
+      "short_title": "阶梯加压与容量",
+      "hook": "用阶梯负载寻找容量拐点，再解释 503 如何扭曲平均延迟。",
+      "description": "对比 CAPACITY 5 与 20，结合逐秒 server.json 采样、busy_responses 和成功响应 p95，说明 VU 阶梯的能力与限制。",
+      "tags": [
+        "stages",
+        "503 busy",
+        "逐秒采样",
+        "容量拐点"
+      ],
+      "cover": "assets/covers/09-阶梯加压与容量.png",
+      "local_video": "videos/09-阶梯加压与容量/09-阶梯加压与容量.mp4",
+      "video_in_git": false,
+      "duration_seconds": 130.603,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "10",
+      "title": "10｜突发流量与恢复",
+      "short_title": "突发流量与恢复",
+      "hook": "故障实验既要制造突发，也要证明指定恢复窗口重新成功。",
+      "description": "把 normal、spike、recovery 分成独立场景，验证 605 次 busy 响应后的恢复，并展示 CAPACITY=30 如何让实验本身失效。",
+      "tags": [
+        "多场景",
+        "gracefulStop",
+        "故障触发",
+        "恢复窗口"
+      ],
+      "cover": "assets/covers/10-突发流量与恢复.png",
+      "local_video": "videos/10-突发流量与恢复/10-突发流量与恢复.mp4",
+      "video_in_git": false,
+      "duration_seconds": 129.301,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "11",
+      "title": "11｜稳定性与趋势分析",
+      "short_title": "稳定性与趋势分析",
+      "hook": "稳定性看趋势：吞吐、延迟与资源必须一起观察。",
+      "description": "用 30 秒 SOAK 真实短测展示 server.json 的 heapKiB 与 completed 分段趋势，同时明确 GC、预热和长稳证据的边界。",
+      "tags": [
+        "SOAK",
+        "heapKiB",
+        "GC / 预热",
+        "分段趋势"
+      ],
+      "cover": "assets/covers/11-稳定性与趋势分析.png",
+      "local_video": "videos/11-稳定性与趋势分析/11-稳定性与趋势分析.mp4",
+      "video_in_git": false,
+      "duration_seconds": 139.819,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "12",
+      "title": "12｜故障定位与对照实验",
+      "short_title": "故障定位与对照实验",
+      "hook": "一次只改一个变量，才能区分慢响应和容量不足。",
+      "description": "固定 4 VU，依次对照默认、DELAY_MS=400、CAPACITY=1 与恢复复测，用 p95、失败率、拒绝数和吞吐组成证据链。",
+      "tags": [
+        "单变量对照",
+        "DELAY_MS",
+        "CAPACITY",
+        "复测"
+      ],
+      "cover": "assets/covers/12-故障定位与对照实验.png",
+      "local_video": "videos/12-故障定位与对照实验/12-故障定位与对照实验.mp4",
+      "video_in_git": false,
+      "duration_seconds": 130.112,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "13",
+      "title": "13｜持续集成与质量门禁",
+      "short_title": "持续集成与质量门禁",
+      "hook": "把轻量回归放进 PR 门禁，让阈值失败真正阻止合并。",
+      "description": "解释固定迭代数、thresholds、GitHub Actions、upload-artifact 与 if: always()；延迟注入触发 exit 99，同时保留失败证据。",
+      "tags": [
+        "CI 门禁",
+        "GitHub Actions",
+        "if: always()",
+        "退出码"
+      ],
+      "cover": "assets/covers/13-持续集成与质量门禁.png",
+      "local_video": "videos/13-持续集成与质量门禁/13-持续集成与质量门禁.mp4",
+      "video_in_git": false,
+      "duration_seconds": 125.717,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    },
+    {
+      "number": "14",
+      "title": "14｜大促上线评审",
+      "short_title": "大促上线评审",
+      "hook": "基线、故障、复测与 25% 余量，最终汇成上线意见与风险边界。",
+      "description": "从 3000 次业务操作/分钟换算请求模型，完成 CAPACITY 5/1/5 与 +25% 余量实验，并给出灰度放行所需条件。",
+      "tags": [
+        "流量模型",
+        "故障定位",
+        "+25% 余量",
+        "灰度上线"
+      ],
+      "cover": "assets/covers/14-大促上线评审.png",
+      "local_video": "videos/14-大促上线评审/14-大促上线评审.mp4",
+      "video_in_git": false,
+      "duration_seconds": 184.64,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30
+    }
+  ]
+}

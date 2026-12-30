@@ -1,0 +1,13 @@
+这一章把混合业务按占比建模，并且用不同指标分别验收。左侧是真实的 mix.js 与 plan 函数，右侧是真实场景报告。
+
+main.js 调用 plan，参数是 rate 等于 2、duration 等于 10 秒。plan 根据业务占比创建两个 constant-arrival-rate 场景：catalog 每秒 8 次，也就是 4 倍；checkout 每秒 2 次。浏览与结账的到达比是 4 比 1。
+
+一次 catalog 只发 1 个 GET 请求；一次 checkout 包含创建订单和查询订单 2 个 HTTP 请求；setup 还会初始化登录 1 次。因此 10 秒理论模型约为 80 次浏览迭代、20 次结账迭代，80 加 40 再加 1 次登录，约 121 个 HTTP 请求，并产生 20 张订单。
+
+mix.js 还用 k6 metrics 创建了两个自定义指标：Trend checkout_ms 记录整笔结账的交易耗时；Rate checkout_ok 记录整笔交易是否正确。thresholds 要求 checkout_ms 的 p95 小于 300 毫秒，checkout_ok 等于 100%，同时分别限制两个场景的失败率、迭代数量和浏览 p95。
+
+真实基线结果是：catalog 81 次，checkout 21 次，总 HTTP 请求 124 个，真实订单 21 张，dropped_iterations 为 0，失败率 0%，checkout_ok 100%，checkout_ms p95 只有 2 毫秒，退出码 0。比理论值多 1 次是调度边界偏差。
+
+现在做练习：给 create 请求加 op 等于 create，给 read 请求加 op 等于 read，并保留原有 tags 和预期状态，再为两条 op 指标增加 p95 小于 250 毫秒的门槛。真实复跑通过：create p95 为 0.668 毫秒，read p95 为 0.28 毫秒，退出码 0。
+
+tags 是 k6 给请求附带的维度标签；按场景、接口或操作聚合后，就能区分浏览失败和结账失败，也能分别给接口定门槛。

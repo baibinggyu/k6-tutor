@@ -1,0 +1,46 @@
+capacity1 reports/2026-12-30T08-39-22.729Z
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.99' rate=33.51%
+
+    http_req_duration{expected_response:true}
+    ✓ 'p(95)<250' p(95)=82.68ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=66.48%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 188    30.765852/s
+    checks_succeeded...: 33.51% 63 out of 188
+    checks_failed......: 66.48% 125 out of 188
+
+    ✗ 成功获取商品
+      ↳  33% — ✓ 63 / ✗ 125
+
+    CUSTOM
+    busy_responses.................: 125    20.456019/s
+
+    HTTP
+    http_req_duration..............: avg=27.73ms  min=117µs    med=422µs    max=82.77ms  p(90)=82.54ms  p(95)=82.61ms 
+      { expected_response:true }...: avg=82ms     min=80.35ms  med=82.45ms  max=82.77ms  p(90)=82.63ms  p(95)=82.68ms 
+    http_req_failed................: 66.48% 125 out of 188
+    http_reqs......................: 188    30.765852/s
+
+    EXECUTION
+    iteration_duration.............: avg=129.18ms min=100.28ms med=102.47ms max=185.06ms p(90)=184.29ms p(95)=184.84ms
+    iterations.....................: 188    30.765852/s
+    vus............................: 4      min=4          max=4
+    vus_max........................: 4      min=4          max=4
+
+    NETWORK
+    data_received..................: 27 kB  4.3 kB/s
+    data_sent......................: 16 kB  2.6 kB/s
+
+
+
+time="2026-12-30T16:39:30+08:00" level=error msg="thresholds on metrics 'checks, http_req_failed' have been crossed"

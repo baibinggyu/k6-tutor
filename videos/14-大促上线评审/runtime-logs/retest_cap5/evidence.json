@@ -1,0 +1,472 @@
+{
+  "num": "14",
+  "chapter": "14-大促上线评审",
+  "label": "retest_cap5",
+  "env": {},
+  "exit_code": 0,
+  "run_dir": "videos/14-大促上线评审/runtime-logs/retest_cap5",
+  "report_dir": "reports/2026-12-30T08-40-48.946Z",
+  "duration": 30.9,
+  "server": {
+    "lesson": "retest_cap5",
+    "capacity": 5,
+    "delay": 80,
+    "code": 0,
+    "backend": "go",
+    "samples": [
+      {
+        "completed": 38,
+        "heapKiB": 667,
+        "orders": 11,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:50.71297Z"
+      },
+      {
+        "completed": 39,
+        "heapKiB": 841,
+        "orders": 20,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:51.679412Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1026,
+        "orders": 30,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:52.680048Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1192,
+        "orders": 40,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:53.682055Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1360,
+        "orders": 50,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:54.683622Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1540,
+        "orders": 60,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:55.684512Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1709,
+        "orders": 70,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:56.686931Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1883,
+        "orders": 81,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:57.687797Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2054,
+        "orders": 91,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:58.688398Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2220,
+        "orders": 101,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:40:59.689422Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2387,
+        "orders": 111,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:00.690627Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2569,
+        "orders": 121,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:01.691873Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2737,
+        "orders": 131,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:02.694508Z"
+      },
+      {
+        "completed": 41,
+        "heapKiB": 2908,
+        "orders": 141,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:03.69614Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 3076,
+        "orders": 151,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:04.697282Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 3246,
+        "orders": 161,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:05.699862Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 682,
+        "orders": 171,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:06.700227Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 870,
+        "orders": 181,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:07.700596Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1047,
+        "orders": 191,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:08.702942Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1213,
+        "orders": 201,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:09.704284Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1379,
+        "orders": 211,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:10.70481Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1547,
+        "orders": 221,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:11.707096Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1745,
+        "orders": 231,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:12.707793Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 1911,
+        "orders": 241,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:13.70825Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2078,
+        "orders": 251,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:14.710013Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2245,
+        "orders": 261,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:15.711391Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2412,
+        "orders": 271,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:16.711726Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2579,
+        "orders": 281,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:17.713991Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2745,
+        "orders": 291,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:18.714678Z"
+      },
+      {
+        "completed": 40,
+        "heapKiB": 2909,
+        "orders": 301,
+        "peak": 4,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:19.714678Z"
+      },
+      {
+        "completed": 3,
+        "heapKiB": 2932,
+        "orders": 301,
+        "peak": 3,
+        "rejected": 0,
+        "time": "2026-12-30T08:41:19.783424Z"
+      }
+    ]
+  },
+  "summary": {
+    "metrics": {
+      "http_req_waiting": {
+        "p(90)": 81.9307,
+        "p(95)": 82.0377,
+        "avg": 54.262369733924515,
+        "min": 0.051,
+        "med": 81.125,
+        "max": 82.559
+      },
+      "http_req_failed": {
+        "passes": 0,
+        "fails": 1804,
+        "value": 0
+      },
+      "http_req_duration": {
+        "max": 82.647,
+        "p(90)": 82.0064,
+        "p(95)": 82.123,
+        "avg": 54.33558592017735,
+        "min": 0.061,
+        "med": 81.205
+      },
+      "http_reqs": {
+        "count": 1804,
+        "rate": 59.96957641001638
+      },
+      "data_received": {
+        "rate": 8419.01048869221,
+        "count": 253260
+      },
+      "iteration_duration": {
+        "p(95)": 82.33862945,
+        "avg": 65.48745282956058,
+        "min": 0.274375,
+        "med": 81.5071665,
+        "max": 82.857583,
+        "p(90)": 82.2344542
+      },
+      "iterations{scenario:catalog}": {
+        "count": 1201,
+        "rate": 39.92431334170159,
+        "thresholds": {
+          "count>=1200": false
+        }
+      },
+      "http_req_duration{expected_response:true}": {
+        "max": 82.647,
+        "p(90)": 82.0064,
+        "p(95)": 82.123,
+        "avg": 54.33558592017735,
+        "min": 0.061,
+        "med": 81.205
+      },
+      "http_req_receiving": {
+        "max": 0.198,
+        "p(90)": 0.075,
+        "p(95)": 0.089,
+        "avg": 0.050994456762749656,
+        "min": 0.004,
+        "med": 0.05
+      },
+      "vus_max": {
+        "value": 16,
+        "min": 16,
+        "max": 16
+      },
+      "http_req_failed{scenario:catalog}": {
+        "passes": 0,
+        "fails": 1201,
+        "thresholds": {
+          "rate<0.01": false
+        },
+        "value": 0
+      },
+      "http_req_failed{scenario:checkout}": {
+        "passes": 0,
+        "fails": 602,
+        "thresholds": {
+          "rate<0.01": false
+        },
+        "value": 0
+      },
+      "checkout_ok": {
+        "passes": 301,
+        "fails": 0,
+        "thresholds": {
+          "rate==1": false
+        },
+        "value": 1
+      },
+      "http_req_connecting": {
+        "avg": 0.0021097560975609757,
+        "min": 0,
+        "med": 0,
+        "max": 0.355,
+        "p(90)": 0,
+        "p(95)": 0
+      },
+      "data_sent": {
+        "count": 212866,
+        "rate": 7076.21056102802
+      },
+      "checks": {
+        "passes": 1502,
+        "fails": 0,
+        "thresholds": {
+          "rate==1": false
+        },
+        "value": 1
+      },
+      "http_req_duration{scenario:catalog,expected_response:true}": {
+        "med": 81.443,
+        "max": 82.647,
+        "p(90)": 82.083,
+        "p(95)": 82.157,
+        "avg": 81.49067110741053,
+        "min": 80.434,
+        "thresholds": {
+          "p(95)<250": false
+        }
+      },
+      "http_req_tls_handshaking": {
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0
+      },
+      "iterations": {
+        "count": 1502,
+        "rate": 49.930323596366186
+      },
+      "iterations{scenario:checkout}": {
+        "count": 301,
+        "rate": 10.006010254664595,
+        "thresholds": {
+          "count>=300": false
+        }
+      },
+      "dropped_iterations": {
+        "count": 0,
+        "rate": 0,
+        "thresholds": {
+          "count==0": false
+        }
+      },
+      "checkout_ms": {
+        "min": 0,
+        "med": 1,
+        "max": 2,
+        "p(90)": 1,
+        "p(95)": 1,
+        "avg": 0.9235880398671097,
+        "thresholds": {
+          "p(95)<300": false
+        }
+      },
+      "vus": {
+        "value": 3,
+        "min": 3,
+        "max": 3
+      },
+      "http_req_blocked": {
+        "max": 0.436,
+        "p(90)": 0.01,
+        "p(95)": 0.011,
+        "avg": 0.009181263858093074,
+        "min": 0,
+        "med": 0.007
+      },
+      "http_req_sending": {
+        "p(95)": 0.03584999999999992,
+        "avg": 0.022221729490022202,
+        "min": 0.001,
+        "med": 0.023,
+        "max": 0.111,
+        "p(90)": 0.03
+      }
+    },
+    "setup_data": "bd8faff7bac74ddd9dabd573e1c6abd0",
+    "root_group": {
+      "checks": {
+        "订单一致且金额正确": {
+          "id": "1da26e4bd9fae87b93047c24205e0d3e",
+          "passes": 301,
+          "fails": 0,
+          "name": "订单一致且金额正确",
+          "path": "::订单一致且金额正确"
+        },
+        "商品价格正确": {
+          "fails": 0,
+          "name": "商品价格正确",
+          "path": "::商品价格正确",
+          "id": "865792ba38099ea4b47e475d65ca8733",
+          "passes": 1201
+        }
+      },
+      "name": "",
+      "path": "",
+      "id": "d41d8cd98f00b204e9800998ecf8427e",
+      "groups": {}
+    }
+  }
+}

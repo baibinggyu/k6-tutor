@@ -1,0 +1,334 @@
+{
+  "num": "08",
+  "chapter": "08-混合业务与分接口指标",
+  "label": "op_tags",
+  "env": {},
+  "exit_code": 0,
+  "run_dir": "videos/08-混合业务与分接口指标/runtime-logs/op_tags",
+  "report_dir": "reports/2026-12-30T08-37-16.641Z",
+  "duration": 11.13,
+  "server": {
+    "lesson": "op_tags",
+    "capacity": 5,
+    "delay": 80,
+    "code": 0,
+    "backend": "go",
+    "samples": [
+      {
+        "completed": 8,
+        "heapKiB": 467,
+        "orders": 3,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:18.63352Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 517,
+        "orders": 4,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:19.600533Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 581,
+        "orders": 6,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:20.601653Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 636,
+        "orders": 8,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:21.6023Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 676,
+        "orders": 10,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:22.603755Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 712,
+        "orders": 12,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:23.604246Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 748,
+        "orders": 14,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:24.605483Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 788,
+        "orders": 16,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:25.606189Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 824,
+        "orders": 18,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:26.607525Z"
+      },
+      {
+        "completed": 8,
+        "heapKiB": 861,
+        "orders": 20,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:27.60842Z"
+      },
+      {
+        "completed": 1,
+        "heapKiB": 895,
+        "orders": 21,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:37:27.70796Z"
+      }
+    ]
+  },
+  "summary": {
+    "metrics": {
+      "http_req_failed{scenario:checkout}": {
+        "passes": 0,
+        "fails": 42,
+        "thresholds": {
+          "rate<0.01": false
+        },
+        "value": 0
+      },
+      "vus_max": {
+        "value": 16,
+        "min": 16,
+        "max": 16
+      },
+      "http_reqs": {
+        "count": 124,
+        "rate": 12.298110157346384
+      },
+      "http_req_sending": {
+        "avg": 0.03156451612903223,
+        "min": 0.003,
+        "med": 0.028,
+        "max": 0.155,
+        "p(90)": 0.047500000000000014,
+        "p(95)": 0.07459999999999992
+      },
+      "http_req_duration{op:create}": {
+        "p(95)": 0.668,
+        "avg": 0.4006666666666667,
+        "min": 0.199,
+        "med": 0.401,
+        "max": 0.724,
+        "p(90)": 0.553,
+        "thresholds": {
+          "p(95)<250": false
+        }
+      },
+      "http_req_tls_handshaking": {
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0
+      },
+      "iterations{scenario:catalog}": {
+        "count": 81,
+        "rate": 8.033442925363364,
+        "thresholds": {
+          "count>=80": false
+        }
+      },
+      "http_req_failed{scenario:catalog}": {
+        "passes": 0,
+        "fails": 81,
+        "thresholds": {
+          "rate<0.01": false
+        },
+        "value": 0
+      },
+      "data_received": {
+        "count": 17376,
+        "rate": 1723.3222749520223
+      },
+      "http_req_duration": {
+        "max": 81.976,
+        "p(90)": 81.7614,
+        "p(95)": 81.80260000000001,
+        "avg": 53.35489516129036,
+        "min": 0.075,
+        "med": 81.3005
+      },
+      "http_req_duration{expected_response:true}": {
+        "max": 81.976,
+        "p(90)": 81.7614,
+        "p(95)": 81.80260000000001,
+        "avg": 53.35489516129036,
+        "min": 0.075,
+        "med": 81.3005
+      },
+      "http_req_blocked": {
+        "avg": 0.06451612903225805,
+        "min": 0.001,
+        "med": 0.009,
+        "max": 0.742,
+        "p(90)": 0.28970000000000024,
+        "p(95)": 0.44764999999999994
+      },
+      "iterations": {
+        "count": 102,
+        "rate": 10.116187387494607
+      },
+      "checkout_ms": {
+        "avg": 1.619047619047619,
+        "min": 1,
+        "med": 2,
+        "max": 3,
+        "p(90)": 2,
+        "p(95)": 2,
+        "thresholds": {
+          "p(95)<300": false
+        }
+      },
+      "vus": {
+        "max": 0,
+        "value": 0,
+        "min": 0
+      },
+      "checks": {
+        "fails": 0,
+        "passes": 102,
+        "thresholds": {
+          "rate==1": false
+        },
+        "value": 1
+      },
+      "checkout_ok": {
+        "fails": 0,
+        "passes": 21,
+        "thresholds": {
+          "rate==1": false
+        },
+        "value": 1
+      },
+      "http_req_duration{op:read}": {
+        "avg": 0.22104761904761902,
+        "min": 0.075,
+        "med": 0.236,
+        "max": 0.338,
+        "p(90)": 0.273,
+        "p(95)": 0.28,
+        "thresholds": {
+          "p(95)<250": false
+        }
+      },
+      "http_req_duration{scenario:catalog,expected_response:true}": {
+        "avg": 81.51269135802472,
+        "min": 80.477,
+        "med": 81.654,
+        "max": 81.976,
+        "p(90)": 81.788,
+        "p(95)": 81.835,
+        "thresholds": {
+          "p(95)<250": false
+        }
+      },
+      "iterations{scenario:checkout}": {
+        "count": 21,
+        "rate": 2.0827444621312425,
+        "thresholds": {
+          "count>=20": false
+        }
+      },
+      "http_req_waiting": {
+        "med": 81.1755,
+        "max": 81.762,
+        "p(90)": 81.6215,
+        "p(95)": 81.64385,
+        "avg": 53.237508064516135,
+        "min": 0.062
+      },
+      "data_sent": {
+        "count": 14704,
+        "rate": 1458.317836722752
+      },
+      "http_req_failed": {
+        "passes": 0,
+        "fails": 124,
+        "value": 0
+      },
+      "http_req_connecting": {
+        "avg": 0.04603225806451612,
+        "min": 0,
+        "med": 0,
+        "max": 0.675,
+        "p(90)": 0.2310000000000002,
+        "p(95)": 0.34155
+      },
+      "http_req_receiving": {
+        "max": 0.292,
+        "p(90)": 0.127,
+        "p(95)": 0.13285,
+        "avg": 0.0858225806451613,
+        "min": 0.01,
+        "med": 0.0895
+      },
+      "iteration_duration": {
+        "p(95)": 82.40002084999999,
+        "avg": 65.29758989215685,
+        "min": 0.487459,
+        "med": 81.806708,
+        "max": 83.915833,
+        "p(90)": 82.1719827
+      },
+      "dropped_iterations": {
+        "count": 0,
+        "rate": 0,
+        "thresholds": {
+          "count==0": false
+        }
+      }
+    },
+    "setup_data": "489c78a0601336d28fe181d6e232af14",
+    "root_group": {
+      "id": "d41d8cd98f00b204e9800998ecf8427e",
+      "groups": {},
+      "checks": {
+        "订单一致且金额正确": {
+          "path": "::订单一致且金额正确",
+          "id": "1da26e4bd9fae87b93047c24205e0d3e",
+          "passes": 21,
+          "fails": 0,
+          "name": "订单一致且金额正确"
+        },
+        "商品价格正确": {
+          "path": "::商品价格正确",
+          "id": "865792ba38099ea4b47e475d65ca8733",
+          "passes": 81,
+          "fails": 0,
+          "name": "商品价格正确"
+        }
+      },
+      "name": "",
+      "path": ""
+    }
+  }
+}

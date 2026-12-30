@@ -1,0 +1,5 @@
+REAL RUN REPORT · 02 EXERCISE
+
+exit code: 0
+orders created: 4
+report: 2026-12-30T08-05-12.403Z

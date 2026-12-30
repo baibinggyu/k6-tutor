@@ -1,0 +1,129 @@
+{
+  "lesson": "capacity30",
+  "capacity": 30,
+  "delay": 80,
+  "code": 99,
+  "backend": "go",
+  "samples": [
+    {
+      "completed": 12,
+      "heapKiB": 336,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:23.940747Z"
+    },
+    {
+      "completed": 10,
+      "heapKiB": 371,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:24.906975Z"
+    },
+    {
+      "completed": 10,
+      "heapKiB": 407,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:25.90813Z"
+    },
+    {
+      "completed": 2,
+      "heapKiB": 413,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:26.909236Z"
+    },
+    {
+      "completed": 125,
+      "heapKiB": 1122,
+      "orders": 0,
+      "peak": 25,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:27.909632Z"
+    },
+    {
+      "completed": 150,
+      "heapKiB": 1503,
+      "orders": 0,
+      "peak": 25,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:28.91014Z"
+    },
+    {
+      "completed": 125,
+      "heapKiB": 1879,
+      "orders": 0,
+      "peak": 25,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:29.910627Z"
+    },
+    {
+      "completed": 150,
+      "heapKiB": 2257,
+      "orders": 0,
+      "peak": 25,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:30.913071Z"
+    },
+    {
+      "completed": 0,
+      "heapKiB": 2261,
+      "orders": 0,
+      "peak": 0,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:31.914037Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 2295,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:32.914632Z"
+    },
+    {
+      "completed": 10,
+      "heapKiB": 2325,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:33.915909Z"
+    },
+    {
+      "completed": 10,
+      "heapKiB": 2357,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:34.916899Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 2389,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:35.917133Z"
+    },
+    {
+      "completed": 10,
+      "heapKiB": 2421,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:36.918037Z"
+    },
+    {
+      "completed": 2,
+      "heapKiB": 2430,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:38:37.042524Z"
+    }
+  ]
+}

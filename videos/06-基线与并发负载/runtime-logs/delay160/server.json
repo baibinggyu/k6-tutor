@@ -1,0 +1,97 @@
+{
+  "lesson": "delay160",
+  "capacity": 5,
+  "delay": 160,
+  "code": 0,
+  "backend": "go",
+  "samples": [
+    {
+      "completed": 12,
+      "heapKiB": 349,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:33.291519Z"
+    },
+    {
+      "completed": 9,
+      "heapKiB": 386,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:34.256782Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 422,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:35.257901Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 464,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:36.259109Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 500,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:37.259894Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 531,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:38.26113Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 566,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:39.260675Z"
+    },
+    {
+      "completed": 9,
+      "heapKiB": 598,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:40.262386Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 633,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:41.262656Z"
+    },
+    {
+      "completed": 12,
+      "heapKiB": 668,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:42.263445Z"
+    },
+    {
+      "completed": 3,
+      "heapKiB": 676,
+      "orders": 0,
+      "peak": 3,
+      "rejected": 0,
+      "time": "2026-12-30T08:36:42.52018Z"
+    }
+  ]
+}

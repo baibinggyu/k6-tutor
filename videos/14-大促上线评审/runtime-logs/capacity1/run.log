@@ -1,0 +1,72 @@
+capacity1 reports/2026-12-30T08-40-17.536Z
+
+
+  █ THRESHOLDS 
+
+    checkout_ms
+    ✓ 'p(95)<300' p(95)=1ms
+
+    checkout_ok
+    ✓ 'rate==1' rate=100.00%
+
+    checks
+    ✗ 'rate==1' rate=40.07%
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    http_req_duration{scenario:catalog,expected_response:true}
+    ✓ 'p(95)<250' p(95)=81.78ms
+
+    http_req_failed{scenario:catalog}
+    ✗ 'rate<0.01' rate=74.93%
+
+    http_req_failed{scenario:checkout}
+    ✓ 'rate<0.01' rate=0.00%
+
+    iterations{scenario:catalog}
+    ✓ 'count>=1200' count=1201
+
+    iterations{scenario:checkout}
+    ✓ 'count>=300' count=301
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1502   49.926081/s
+    checks_succeeded...: 40.07% 602 out of 1502
+    checks_failed......: 59.92% 900 out of 1502
+
+    ✓ 订单一致且金额正确
+    ✗ 商品价格正确
+      ↳  25% — ✓ 301 / ✗ 900
+
+    CUSTOM
+    checkout_ms.....................................: avg=830.56µs min=0s       med=1ms      max=2ms     p(90)=1ms     p(95)=1ms    
+    checkout_ok.....................................: 100.00% 301 out of 301
+
+    HTTP
+    http_req_duration...............................: avg=13.84ms  min=64µs     med=379µs    max=82.65ms p(90)=81.27ms p(95)=81.42ms
+      { expected_response:true }....................: avg=27.23ms  min=64µs     med=311.5µs  max=82.65ms p(90)=81.42ms p(95)=81.54ms
+      { scenario:catalog,expected_response:true }...: avg=81.29ms  min=80.4ms   med=81.32ms  max=82.65ms p(90)=81.67ms p(95)=81.78ms
+    http_req_failed.................................: 49.88%  900 out of 1804
+      { scenario:catalog }..........................: 74.93%  900 out of 1201
+      { scenario:checkout }.........................: 0.00%   0 out of 602
+    http_reqs.......................................: 1804    59.964481/s
+
+    EXECUTION
+    dropped_iterations..............................: 0       0/s
+    iteration_duration..............................: avg=16.85ms  min=134.58µs med=657.04µs max=82.9ms  p(90)=81.51ms p(95)=81.66ms
+    iterations......................................: 1502    49.926081/s
+      { scenario:catalog }..........................: 1201    39.920921/s
+      { scenario:checkout }.........................: 301     10.00516/s
+    vus.............................................: 0       min=0           max=0 
+    vus_max.........................................: 16      min=16          max=16
+
+    NETWORK
+    data_received...................................: 255 kB  8.5 kB/s
+    data_sent.......................................: 213 kB  7.1 kB/s
+
+
+
+time="2026-12-30T16:40:48+08:00" level=error msg="thresholds on metrics 'checks, http_req_failed{scenario:catalog}' have been crossed"

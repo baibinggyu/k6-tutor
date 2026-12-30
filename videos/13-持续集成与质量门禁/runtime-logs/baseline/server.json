@@ -1,0 +1,25 @@
+{
+  "lesson": "baseline",
+  "capacity": 5,
+  "delay": 80,
+  "code": 0,
+  "backend": "go",
+  "samples": [
+    {
+      "completed": 12,
+      "heapKiB": 340,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:39:39.444625Z"
+    },
+    {
+      "completed": 8,
+      "heapKiB": 367,
+      "orders": 0,
+      "peak": 2,
+      "rejected": 0,
+      "time": "2026-12-30T08:39:40.281073Z"
+    }
+  ]
+}

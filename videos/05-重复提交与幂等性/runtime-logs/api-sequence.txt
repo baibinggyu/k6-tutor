@@ -1,0 +1,7 @@
+REAL IDEMPOTENCY SEQUENCE  (Bearer token redacted)
+
+Idempotency-Key: purchase-demo
+
+1) quantity=2  first   -> 201  {"id":"1","totalCents":5800}
+2) quantity=2  retry   -> 200  {"id":"1","totalCents":5800}
+3) quantity=3  same key -> 409  {"error":"conflict"}

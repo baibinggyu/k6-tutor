@@ -1,0 +1,6 @@
+REAL API ISOLATION MATRIX  (Bearer tokens redacted)
+
+POST /private/orders   as alice  -> 201  {"id":"1","totalCents":2900}
+GET  /private/orders/1 as alice  -> 200  {"id":"1","totalCents":2900}
+GET  /private/orders/1 as bob    -> 404  {"error":"not found"}
+GET  /private/orders/1 anonymous -> 401  {}

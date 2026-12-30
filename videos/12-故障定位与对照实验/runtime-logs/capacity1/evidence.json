@@ -1,0 +1,217 @@
+{
+  "num": "12",
+  "chapter": "12-故障定位与对照实验",
+  "label": "capacity1",
+  "env": {
+    "CAPACITY": "1"
+  },
+  "exit_code": 99,
+  "run_dir": "videos/12-故障定位与对照实验/runtime-logs/capacity1",
+  "report_dir": "reports/2026-12-30T08-39-22.729Z",
+  "duration": 7.4,
+  "server": {
+    "lesson": "capacity1",
+    "capacity": 1,
+    "delay": 80,
+    "code": 99,
+    "backend": "go",
+    "samples": [
+      {
+        "completed": 10,
+        "heapKiB": 419,
+        "orders": 0,
+        "peak": 1,
+        "rejected": 23,
+        "time": "2026-12-30T08:39:24.972635Z"
+      },
+      {
+        "completed": 11,
+        "heapKiB": 501,
+        "orders": 0,
+        "peak": 1,
+        "rejected": 18,
+        "time": "2026-12-30T08:39:25.940785Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 589,
+        "orders": 0,
+        "peak": 1,
+        "rejected": 22,
+        "time": "2026-12-30T08:39:26.943034Z"
+      },
+      {
+        "completed": 11,
+        "heapKiB": 673,
+        "orders": 0,
+        "peak": 1,
+        "rejected": 20,
+        "time": "2026-12-30T08:39:27.944021Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 766,
+        "orders": 0,
+        "peak": 1,
+        "rejected": 22,
+        "time": "2026-12-30T08:39:28.94611Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 850,
+        "orders": 0,
+        "peak": 1,
+        "rejected": 20,
+        "time": "2026-12-30T08:39:29.946781Z"
+      },
+      {
+        "completed": 1,
+        "heapKiB": 854,
+        "orders": 0,
+        "peak": 1,
+        "rejected": 0,
+        "time": "2026-12-30T08:39:30.069325Z"
+      }
+    ]
+  },
+  "summary": {
+    "metrics": {
+      "http_req_tls_handshaking": {
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0,
+        "min": 0
+      },
+      "data_received": {
+        "count": 26570,
+        "rate": 4348.131326330611
+      },
+      "iterations": {
+        "count": 188,
+        "rate": 30.765852064364125
+      },
+      "data_sent": {
+        "count": 15792,
+        "rate": 2584.331573406587
+      },
+      "checks": {
+        "fails": 125,
+        "passes": 63,
+        "thresholds": {
+          "rate>0.99": true
+        },
+        "value": 0.3351063829787234
+      },
+      "http_req_sending": {
+        "avg": 0.023484042553191472,
+        "min": 0.002,
+        "med": 0.023,
+        "max": 0.128,
+        "p(90)": 0.028,
+        "p(95)": 0.03829999999999998
+      },
+      "http_req_duration": {
+        "med": 0.422,
+        "max": 82.777,
+        "p(90)": 82.5462,
+        "p(95)": 82.6113,
+        "avg": 27.733244680851065,
+        "min": 0.117
+      },
+      "http_req_waiting": {
+        "min": 0.105,
+        "med": 0.342,
+        "max": 82.664,
+        "p(90)": 82.4251,
+        "p(95)": 82.47845,
+        "avg": 27.649861702127655
+      },
+      "iteration_duration": {
+        "max": 185.068625,
+        "p(90)": 184.29911679999998,
+        "p(95)": 184.84846885000002,
+        "avg": 129.18815894680858,
+        "min": 100.283708,
+        "med": 102.4718335
+      },
+      "http_req_receiving": {
+        "avg": 0.05989893617021278,
+        "min": 0.006,
+        "med": 0.056,
+        "max": 0.204,
+        "p(90)": 0.0913,
+        "p(95)": 0.10494999999999997
+      },
+      "http_reqs": {
+        "count": 188,
+        "rate": 30.765852064364125
+      },
+      "vus_max": {
+        "value": 4,
+        "min": 4,
+        "max": 4
+      },
+      "http_req_failed": {
+        "passes": 125,
+        "fails": 63,
+        "thresholds": {
+          "rate<0.01": true
+        },
+        "value": 0.6648936170212766
+      },
+      "http_req_blocked": {
+        "avg": 0.012196808510638256,
+        "min": 0.001,
+        "med": 0.007,
+        "max": 0.255,
+        "p(90)": 0.01,
+        "p(95)": 0.012649999999999991
+      },
+      "vus": {
+        "value": 4,
+        "min": 4,
+        "max": 4
+      },
+      "http_req_duration{expected_response:true}": {
+        "min": 80.353,
+        "med": 82.456,
+        "max": 82.777,
+        "p(90)": 82.63860000000001,
+        "p(95)": 82.6827,
+        "avg": 82.0095873015873,
+        "thresholds": {
+          "p(95)<250": false
+        }
+      },
+      "http_req_connecting": {
+        "avg": 0.004053191489361702,
+        "min": 0,
+        "med": 0,
+        "max": 0.207,
+        "p(90)": 0,
+        "p(95)": 0
+      },
+      "busy_responses": {
+        "count": 125,
+        "rate": 20.456018659816575
+      }
+    },
+    "root_group": {
+      "id": "d41d8cd98f00b204e9800998ecf8427e",
+      "groups": {},
+      "checks": {
+        "成功获取商品": {
+          "id": "b6a7f827264621d4777070160a1be085",
+          "passes": 63,
+          "fails": 125,
+          "name": "成功获取商品",
+          "path": "::成功获取商品"
+        }
+      },
+      "name": "",
+      "path": ""
+    }
+  }
+}

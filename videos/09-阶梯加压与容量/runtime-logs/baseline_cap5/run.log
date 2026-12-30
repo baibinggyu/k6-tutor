@@ -1,0 +1,46 @@
+baseline_cap5 reports/2026-12-30T08-37-27.769Z
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.99' rate=45.44%
+
+    http_req_duration{expected_response:true}
+    ✓ 'p(95)<250' p(95)=81.63ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=54.55%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1492   82.597064/s
+    checks_succeeded...: 45.44% 678 out of 1492
+    checks_failed......: 54.55% 814 out of 1492
+
+    ✗ 成功获取商品
+      ↳  45% — ✓ 678 / ✗ 814
+
+    CUSTOM
+    busy_responses.................: 814    45.06301/s
+
+    HTTP
+    http_req_duration..............: avg=36.99ms  min=51µs     med=462µs    max=82.56ms p(90)=81.47ms  p(95)=81.56ms
+      { expected_response:true }...: avg=81.03ms  min=80.15ms  med=81.07ms  max=82.56ms p(90)=81.57ms  p(95)=81.63ms
+    http_req_failed................: 54.55% 814 out of 1492
+    http_reqs......................: 1492   82.597064/s
+
+    EXECUTION
+    iteration_duration.............: avg=137.79ms min=100.14ms med=101.65ms max=183.8ms p(90)=182.62ms p(95)=182.8ms
+    iterations.....................: 1492   82.597064/s
+    vus............................: 1      min=1           max=20
+    vus_max........................: 20     min=20          max=20
+
+    NETWORK
+    data_received..................: 211 kB 12 kB/s
+    data_sent......................: 125 kB 6.9 kB/s
+
+
+
+time="2026-12-30T16:37:46+08:00" level=error msg="thresholds on metrics 'checks, http_req_failed' have been crossed"

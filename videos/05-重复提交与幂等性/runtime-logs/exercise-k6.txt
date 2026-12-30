@@ -1,0 +1,57 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: main.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 3 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 9 iterations shared among 3 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate==1' rate=66.66%
+
+    http_req_failed
+    ✗ 'rate==0' rate=32.14%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 27     13775.510204/s
+    checks_succeeded...: 66.66% 18 out of 27
+    checks_failed......: 33.33% 9 out of 27
+
+    ✓ 首次创建
+    ✗ 重试复用原单
+      ↳  0% — ✓ 0 / ✗ 9
+    ✓ 同键不同数量发生冲突
+
+    HTTP
+    http_req_duration..............: avg=96.46µs  min=50µs     med=70µs     max=288µs    p(90)=207.9µs  p(95)=226.1µs 
+      { expected_response:true }...: avg=105.63µs min=57µs     med=70µs     max=288µs    p(90)=219.8µs  p(95)=236.69µs
+    http_req_failed................: 32.14% 9 out of 28
+    http_reqs......................: 28     14285.714286/s
+
+    EXECUTION
+    iteration_duration.............: avg=394.97µs min=229.91µs med=290.66µs max=659.83µs p(90)=656.93µs p(95)=658.38µs
+    iterations.....................: 9      4591.836735/s
+
+    NETWORK
+    data_received..................: 3.9 kB 2.0 MB/s
+    data_sent......................: 7.0 kB 3.6 MB/s
+
+
+
+
+running (00m00.0s), 0/3 VUs, 9 complete and 0 interrupted iterations
+default ✓ [ 100% ] 3 VUs  00m00.0s/10m0s  9/9 shared iters
+time="2026-12-30T16:05:18+08:00" level=error msg="thresholds on metrics 'checks, http_req_failed' have been crossed"

@@ -1,0 +1,314 @@
+{
+  "num": "10",
+  "chapter": "10-突发流量与恢复",
+  "label": "capacity30",
+  "env": {
+    "CAPACITY": "30"
+  },
+  "exit_code": 99,
+  "run_dir": "videos/10-突发流量与恢复/runtime-logs/capacity30",
+  "report_dir": "reports/2026-12-30T08-38-22.298Z",
+  "duration": 14.81,
+  "server": {
+    "lesson": "capacity30",
+    "capacity": 30,
+    "delay": 80,
+    "code": 99,
+    "backend": "go",
+    "samples": [
+      {
+        "completed": 12,
+        "heapKiB": 336,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:23.940747Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 371,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:24.906975Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 407,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:25.90813Z"
+      },
+      {
+        "completed": 2,
+        "heapKiB": 413,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:26.909236Z"
+      },
+      {
+        "completed": 125,
+        "heapKiB": 1122,
+        "orders": 0,
+        "peak": 25,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:27.909632Z"
+      },
+      {
+        "completed": 150,
+        "heapKiB": 1503,
+        "orders": 0,
+        "peak": 25,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:28.91014Z"
+      },
+      {
+        "completed": 125,
+        "heapKiB": 1879,
+        "orders": 0,
+        "peak": 25,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:29.910627Z"
+      },
+      {
+        "completed": 150,
+        "heapKiB": 2257,
+        "orders": 0,
+        "peak": 25,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:30.913071Z"
+      },
+      {
+        "completed": 0,
+        "heapKiB": 2261,
+        "orders": 0,
+        "peak": 0,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:31.914037Z"
+      },
+      {
+        "completed": 12,
+        "heapKiB": 2295,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:32.914632Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 2325,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:33.915909Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 2357,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:34.916899Z"
+      },
+      {
+        "completed": 12,
+        "heapKiB": 2389,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:35.917133Z"
+      },
+      {
+        "completed": 10,
+        "heapKiB": 2421,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:36.918037Z"
+      },
+      {
+        "completed": 2,
+        "heapKiB": 2430,
+        "orders": 0,
+        "peak": 2,
+        "rejected": 0,
+        "time": "2026-12-30T08:38:37.042524Z"
+      }
+    ]
+  },
+  "summary": {
+    "root_group": {
+      "name": "",
+      "path": "",
+      "id": "d41d8cd98f00b204e9800998ecf8427e",
+      "groups": {},
+      "checks": {
+        "成功获取商品": {
+          "id": "b6a7f827264621d4777070160a1be085",
+          "passes": 640,
+          "fails": 0,
+          "name": "成功获取商品",
+          "path": "::成功获取商品"
+        }
+      }
+    },
+    "metrics": {
+      "busy_responses{scenario:spike}": {
+        "count": 0,
+        "rate": 0,
+        "thresholds": {
+          "count>0": true
+        }
+      },
+      "vus": {
+        "value": 2,
+        "min": 0,
+        "max": 25
+      },
+      "http_req_failed{scenario:normal}": {
+        "passes": 0,
+        "fails": 34,
+        "thresholds": {
+          "rate==0": false
+        },
+        "value": 0
+      },
+      "http_req_receiving": {
+        "min": 0.004,
+        "med": 0.023,
+        "max": 0.459,
+        "p(90)": 0.07510000000000001,
+        "p(95)": 0.09,
+        "avg": 0.036134374999999996
+      },
+      "vus_max": {
+        "value": 25,
+        "min": 25,
+        "max": 25
+      },
+      "iterations": {
+        "count": 640,
+        "rate": 45.35116862521121
+      },
+      "http_req_waiting": {
+        "min": 80.18,
+        "med": 81.745,
+        "max": 82.785,
+        "p(90)": 82.3285,
+        "p(95)": 82.44805,
+        "avg": 81.72933125000006
+      },
+      "busy_responses": {
+        "count": 0,
+        "rate": 0
+      },
+      "http_req_duration": {
+        "min": 80.22,
+        "med": 81.8005,
+        "max": 82.821,
+        "p(90)": 82.3904,
+        "p(95)": 82.5141,
+        "avg": 81.78856093750002
+      },
+      "http_req_duration{expected_response:true}": {
+        "max": 82.821,
+        "p(90)": 82.3904,
+        "p(95)": 82.5141,
+        "avg": 81.78856093750002,
+        "min": 80.22,
+        "med": 81.8005
+      },
+      "http_req_tls_handshaking": {
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0
+      },
+      "data_sent": {
+        "count": 53760,
+        "rate": 3809.4981645177418
+      },
+      "http_req_failed{scenario:recovery}": {
+        "passes": 0,
+        "fails": 56,
+        "thresholds": {
+          "rate==0": false
+        },
+        "value": 0
+      },
+      "checks": {
+        "passes": 640,
+        "fails": 0,
+        "value": 1
+      },
+      "http_req_failed": {
+        "passes": 0,
+        "fails": 640,
+        "value": 0
+      },
+      "http_req_duration{scenario:recovery}": {
+        "p(95)": 81.707,
+        "avg": 81.42398214285716,
+        "min": 80.702,
+        "med": 81.557,
+        "max": 81.78,
+        "p(90)": 81.687,
+        "thresholds": {
+          "p(95)<250": false
+        }
+      },
+      "checks{scenario:recovery}": {
+        "passes": 56,
+        "fails": 0,
+        "thresholds": {
+          "rate==1": false
+        },
+        "value": 1
+      },
+      "http_reqs": {
+        "count": 640,
+        "rate": 45.35116862521121
+      },
+      "http_req_blocked": {
+        "avg": 0.04109218750000025,
+        "min": 0,
+        "med": 0.004,
+        "max": 1.716,
+        "p(90)": 0.01,
+        "p(95)": 0.027099999999999944
+      },
+      "http_req_sending": {
+        "avg": 0.023095312499999972,
+        "min": 0.001,
+        "med": 0.009,
+        "max": 1.091,
+        "p(90)": 0.028,
+        "p(95)": 0.07529999999999983
+      },
+      "iteration_duration": {
+        "max": 184.73225,
+        "p(90)": 183.6910539,
+        "p(95)": 183.86309585,
+        "avg": 182.99212856875016,
+        "min": 180.827458,
+        "med": 183.0549165
+      },
+      "data_received": {
+        "rate": 6349.163607529569,
+        "count": 89600
+      },
+      "http_req_connecting": {
+        "min": 0,
+        "med": 0,
+        "max": 1.368,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.02871250000000001
+      }
+    }
+  }
+}

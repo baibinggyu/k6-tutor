@@ -1,0 +1,18 @@
+{
+  "name": "k6-tutor",
+  "private": true,
+  "scripts": {
+    "test": "node run.mjs smoke",
+    "flow": "node run.mjs flow",
+    "load": "node run.mjs load",
+    "stress": "node run.mjs stress",
+    "lesson": "node run.mjs",
+    "ci": "node ci.mjs",
+    "compare": "node compare.mjs",
+    "covers": "python3 scripts/generate_covers.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "description": "14 章 k6 + Go 接口与性能测试实战教程，含真实运行取证与 Remotion 讲解视频工程"
+}

@@ -1,0 +1,44 @@
+delay160 reports/2026-12-30T08-36-31.652Z
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+
+    http_req_duration{expected_response:true}
+    ✓ 'p(95)<250' p(95)=161.87ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 117     11.421798/s
+    checks_succeeded...: 100.00% 117 out of 117
+    checks_failed......: 0.00%   0 out of 117
+
+    ✓ 成功获取商品
+
+    CUSTOM
+    busy_responses.................: 0      0/s
+
+    HTTP
+    http_req_duration..............: avg=161.56ms min=160.82ms med=161.65ms max=162.8ms  p(90)=161.81ms p(95)=161.87ms
+      { expected_response:true }...: avg=161.56ms min=160.82ms med=161.65ms max=162.8ms  p(90)=161.81ms p(95)=161.87ms
+    http_req_failed................: 0.00%  0 out of 117
+    http_reqs......................: 117    11.421798/s
+
+    EXECUTION
+    iteration_duration.............: avg=262.61ms min=261.2ms  med=262.65ms max=264.55ms p(90)=263.24ms p(95)=263.28ms
+    iterations.....................: 117    11.421798/s
+    vus............................: 3      min=3        max=3
+    vus_max........................: 3      min=3        max=3
+
+    NETWORK
+    data_received..................: 16 kB  1.6 kB/s
+    data_sent......................: 9.8 kB 959 B/s
+
+
+

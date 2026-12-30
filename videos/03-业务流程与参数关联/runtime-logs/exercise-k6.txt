@@ -1,0 +1,58 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: main.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 2 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 6 iterations shared among 2 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_failed
+    ✗ 'rate==0' rate=25.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 30      120.622412/s
+    checks_succeeded...: 100.00% 30 out of 30
+    checks_failed......: 0.00%   0 out of 30
+
+    ✓ 商品可购买
+    ✓ 创建订单并返回 ID
+    ✓ 查到刚创建的订单
+    ✓ 订单金额正确
+    ✓ 拒绝无效订单
+
+    HTTP
+    http_req_duration..............: avg=20.52ms min=205µs   med=288.5µs max=81.59ms p(90)=81.47ms p(95)=81.58ms
+      { expected_response:true }...: avg=27.28ms min=205µs   med=338.5µs max=81.59ms p(90)=81.51ms p(95)=81.59ms
+    http_req_failed................: 25.00% 6 out of 24
+    http_reqs......................: 24     96.497929/s
+
+    EXECUTION
+    iteration_duration.............: avg=82.83ms min=82.17ms med=82.8ms  max=83.51ms p(90)=83.51ms p(95)=83.51ms
+    iterations.....................: 6      24.124482/s
+
+    NETWORK
+    data_received..................: 3.4 kB 14 kB/s
+    data_sent......................: 2.9 kB 12 kB/s
+
+
+
+
+running (00m00.2s), 0/2 VUs, 6 complete and 0 interrupted iterations
+default ✓ [ 100% ] 2 VUs  00m00.2s/10m0s  6/6 shared iters
+time="2026-12-30T16:05:14+08:00" level=error msg="thresholds on metrics 'http_req_failed' have been crossed"

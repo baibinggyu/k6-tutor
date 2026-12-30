@@ -1,0 +1,55 @@
+baseline_cap5 reports/2026-12-30T08-38-07.410Z
+
+
+  █ THRESHOLDS 
+
+    busy_responses{scenario:spike}
+    ✓ 'count>0' count=605
+
+    checks{scenario:recovery}
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_duration{scenario:recovery}
+    ✓ 'p(95)<250' p(95)=81.83ms
+
+    http_req_failed{scenario:normal}
+    ✓ 'rate==0' rate=0.00%
+
+    http_req_failed{scenario:recovery}
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 917    64.931253/s
+    checks_succeeded...: 34.02% 312 out of 917
+    checks_failed......: 65.97% 605 out of 917
+
+    ✗ 成功获取商品
+      ↳  34% — ✓ 312 / ✗ 605
+
+    CUSTOM
+    busy_responses.................: 605    42.839049/s
+      { scenario:spike }...........: 605    42.839049/s
+
+    HTTP
+    http_req_duration..............: avg=27.92ms  min=99µs    med=516µs    max=82.64ms  p(90)=81.63ms  p(95)=81.72ms 
+      { expected_response:true }...: avg=81.23ms  min=80.32ms med=81.3ms   max=82.64ms  p(90)=81.76ms  p(95)=81.82ms 
+      { scenario:recovery }........: avg=81.58ms  min=80.68ms med=81.7ms   max=81.85ms  p(90)=81.79ms  p(95)=81.83ms 
+    http_req_failed................: 65.97% 605 out of 917
+      { scenario:normal }..........: 0.00%  0 out of 34
+      { scenario:recovery }........: 0.00%  0 out of 56
+    http_reqs......................: 917    64.931253/s
+
+    EXECUTION
+    iteration_duration.............: avg=128.82ms min=100.2ms med=101.64ms max=184.21ms p(90)=182.79ms p(95)=183.05ms
+    iterations.....................: 917    64.931253/s
+    vus............................: 2      min=0          max=25
+    vus_max........................: 25     min=25         max=25
+
+    NETWORK
+    data_received..................: 130 kB 9.2 kB/s
+    data_sent......................: 77 kB  5.5 kB/s
+
+
+

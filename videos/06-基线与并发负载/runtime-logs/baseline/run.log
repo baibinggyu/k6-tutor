@@ -1,0 +1,44 @@
+baseline reports/2026-12-30T08-36-19.742Z
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+
+    http_req_duration{expected_response:true}
+    ✓ 'p(95)<250' p(95)=81.87ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 165     16.406658/s
+    checks_succeeded...: 100.00% 165 out of 165
+    checks_failed......: 0.00%   0 out of 165
+
+    ✓ 成功获取商品
+
+    CUSTOM
+    busy_responses.................: 0     0/s
+
+    HTTP
+    http_req_duration..............: avg=81.58ms  min=80.36ms  med=81.67ms  max=82.33ms  p(90)=81.83ms  p(95)=81.87ms 
+      { expected_response:true }...: avg=81.58ms  min=80.36ms  med=81.67ms  max=82.33ms  p(90)=81.83ms  p(95)=81.87ms 
+    http_req_failed................: 0.00% 0 out of 165
+    http_reqs......................: 165   16.406658/s
+
+    EXECUTION
+    iteration_duration.............: avg=182.78ms min=180.66ms med=182.92ms max=184.72ms p(90)=183.23ms p(95)=183.33ms
+    iterations.....................: 165   16.406658/s
+    vus............................: 3     min=3        max=3
+    vus_max........................: 3     min=3        max=3
+
+    NETWORK
+    data_received..................: 23 kB 2.3 kB/s
+    data_sent......................: 14 kB 1.4 kB/s
+
+
+
